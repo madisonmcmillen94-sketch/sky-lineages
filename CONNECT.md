@@ -1,9 +1,8 @@
 # Sky Lineages — before launch checklist
 
-What to connect before this site goes live. Nothing here is published or
-deployed yet — this is a local build for review.
+**✅ LIVE Dec 3, 2026 — free, no funds spent.** Deployed to GitHub Pages (repo `madisonmcmillen94-sketch/sky-lineages`, branch `master`, `.nojekyll` included). Live at **https://thedealnest.site/sky-lineages/** — GitHub Pages is using the custom domain `thedealnest.site` already set on her account (the plain `madisonmcmillen94-sketch.github.io/sky-lineages/` URL redirects to it). Canonicals/sitemap/robots point at the github.io URL; they still work, but can be switched to thedealnest.site later if she wants. All internal links were converted to relative paths so the site works under the `/sky-lineages/` subpath; the Decan Wheel / Sky Diary script is byte-identical to her original file.
 
-## 1. Domain + hosting
+## 1. Domain + hosting — DONE (see above)
 
 **Firebase Hosting**
 - Create a Firebase project, run `firebase init hosting`, set the public
