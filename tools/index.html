@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sky Tools: Decan Wheel &amp; Sky Diary | Sky Lineages</title>
+<meta name="description" content="Try the Decan Wheel and the Sky Diary: find today&#x27;s decan and log the sky, the weather, and your body, the way ancient sky-watchers did.">
+<link rel="canonical" href="https://madisonmcmillen94-sketch.github.io/sky-lineages/tools/">
+<meta property="og:title" content="Sky Tools: Decan Wheel &amp; Sky Diary | Sky Lineages">
+<meta property="og:description" content="Try the Decan Wheel and the Sky Diary: find today&#x27;s decan and log the sky, the weather, and your body, the way ancient sky-watchers did.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://madisonmcmillen94-sketch.github.io/sky-lineages/tools/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>try{var t=localStorage.getItem("sky-theme");if(t){document.documentElement.setAttribute("data-theme",t)}else if(window.matchMedia("(prefers-color-scheme: dark)").matches){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}</script>
+<style>
+/* Scoped from lunaaura-sky-tools.html: all rules live under .sky-tools. */
+
+.sky-tools{--bg:#eef0f7;--surface:#fff;--ink:#1c1a3a;--muted:#5b5a7a;--line:#cfd2e6;--wedge:#dfe3f3;--wedge2:#c9cfe8;--gold:#b8841f;--goldfill:#e8c46a;--accent:#2e4a8f;color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .sky-tools{--bg:#12102a;--surface:#1c1a3d;--ink:#eceaf8;--muted:#a9a7c9;--line:#35336a;--wedge:#25235a;--wedge2:#2e2c6c;--gold:#e0b45a;--goldfill:#d2a54a;--accent:#8fa8ee;color-scheme:dark}}
+:root[data-theme="dark"] .sky-tools{--bg:#12102a;--surface:#1c1a3d;--ink:#eceaf8;--muted:#a9a7c9;--line:#35336a;--wedge:#25235a;--wedge2:#2e2c6c;--gold:#e0b45a;--goldfill:#d2a54a;--accent:#8fa8ee;color-scheme:dark}
+
+
+.sky-tools{color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif}
+.sky-tools .sky-tools-inner{max-width:640px;margin:0 auto;padding:20px 18px 40px}
+.sky-tools h1{font:600 2rem/1.15 "Cormorant Garamond",Georgia,serif;margin:8px 0 4px}
+.sky-tools h2{font:600 1.35rem/1.2 "Cormorant Garamond",Georgia,serif;margin:0 0 8px}
+.sky-tools .sub{color:var(--muted);margin:0 0 16px;max-width:60ch}
+.sky-tools nav{display:flex;gap:6px;margin:12px 0 18px;border-bottom:1px solid var(--line)}
+.sky-tools nav button{background:none;border:0;border-bottom:3px solid transparent;color:var(--muted);font:600 1rem "Hanken Grotesk",sans-serif;padding:10px 14px;cursor:pointer}
+.sky-tools nav button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--gold)}
+.sky-tools button:focus-visible,.sky-tools select:focus-visible,.sky-tools input:focus-visible,.sky-tools textarea:focus-visible,.sky-tools .w:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.sky-tools .panel[hidden]{display:none}
+.sky-tools #wheel{width:100%;max-width:420px;display:block;margin:0 auto}
+.sky-tools .w{fill:var(--wedge);stroke:var(--bg);stroke-width:1.5;cursor:pointer}
+.sky-tools .w:nth-child(3n+2){fill:var(--wedge2)}
+.sky-tools .w.now{fill:var(--goldfill)}
+.sky-tools .w.sel{stroke:var(--gold);stroke-width:3}
+.sky-tools .num{font:500 9px "Hanken Grotesk",sans-serif;fill:var(--muted);pointer-events:none;text-anchor:middle}
+.sky-tools .now+.num{fill:#1c1a3a;font-weight:600}
+.sky-tools .card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;margin:16px 0}
+.sky-tools .omen{font:500 1.2rem/1.45 "Cormorant Garamond",Georgia,serif}
+.sky-tools .fine{color:var(--muted);font-size:.88rem}
+.sky-tools label{display:block;font-weight:600;font-size:.92rem;margin:12px 0 4px}
+.sky-tools select,.sky-tools input,.sky-tools textarea{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 10px}
+.sky-tools .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sky-tools .btn{background:var(--gold);color:#1c1a3a;border:0;border-radius:8px;font:600 1rem "Hanken Grotesk",sans-serif;padding:11px 18px;margin-top:14px;cursor:pointer}
+.sky-tools .entry{border-top:1px solid var(--line);padding:12px 0}
+.sky-tools .entry:first-child{border-top:0}
+.sky-tools .entry b{font-weight:600}
+.sky-tools .del{background:none;border:0;color:var(--accent);cursor:pointer;font:inherit;padding:0;text-decoration:underline}
+@media (prefers-reduced-motion:no-preference){.sky-tools .w{transition:fill .2s}}
+
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+<div class="header-row">
+<a class="wordmark" href="../"><span class="moon">☾</span> Sky Lineages</a>
+<button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+<button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle dark mode" title="Dark mode">☾</button>
+</div>
+<nav class="site-nav" id="site-nav" aria-label="Main navigation">
+<ul><li><a href="../">Home</a></li><li><a href="../learn/">Learn</a></li><li><a href="../tools/" aria-current="page">Tools</a></li><li><a href="../printables/">Store</a></li><li><a href="../blog/">Blog</a></li><li><a href="../about/">About</a></li><li><a href="../contact/">Contact</a></li></ul>
+</nav>
+</header>
+<main id="main">
+<div class="wrap">
+<div class="sky-tools"><div class="sky-tools-inner">
+<h1>Sky Tools</h1>
+<p class="sub">Two ways to practice what ancient sky-watchers did: find where today sits on an Egyptian-style decan wheel, and keep a Babylonian-style diary that records the sky, your body, and your day together.</p>
+<nav role="tablist" aria-label="Sky tools">
+<button role="tab" id="t1" aria-selected="true" aria-controls="p1">Decan wheel</button>
+<button role="tab" id="t2" aria-selected="false" aria-controls="p2">Sky diary</button>
+</nav>
+
+<section class="panel" id="p1" role="tabpanel" aria-labelledby="t1">
+<svg id="wheel" viewBox="0 0 360 360" role="img" aria-label="Wheel of 36 decans, each about ten days long"></svg>
+<div class="card" id="info" aria-live="polite"></div>
+<div class="card">
+<h2>Today’s omen</h2>
+<p class="omen" id="omen"></p>
+<p class="fine">Written in the old “If… then…” omen style, for reflection only. It is not a prediction.</p>
+</div>
+<p class="fine" id="sirius"></p>
+<p class="fine">About the wheel: the ancient Egyptians divided the sky into 36 star groups called decans, each ruling a ten-day “week.” Their decans were tied to stars and drifted against the calendar. This wheel uses the later Hellenistic version, which divides the Sun’s yearly path into 36 equal parts, so the dates are approximate.</p>
+</section>
+
+<section class="panel" id="p2" role="tabpanel" aria-labelledby="t2" hidden>
+<div class="card">
+<h2>Tonight’s entry</h2>
+<p class="fine">Babylonian scribes logged the sky, the weather, and daily events in one record. Do the same with your body.</p>
+<label for="sky">Sky tonight</label><input id="sky" type="text">
+<div class="row">
+<div><label for="wx">Weather</label><select id="wx"><option>Clear</option><option>Partly cloudy</option><option>Cloudy</option><option>Rain or storm</option></select></div>
+<div><label for="area">Body area</label><select id="area"><option>Head and jaw</option><option>Throat and neck</option><option>Shoulders</option><option>Chest</option><option>Stomach</option><option>Hips and back</option><option>Arms and hands</option><option>Legs and feet</option><option>Whole body</option></select></div>
+</div>
+<div class="row">
+<div><label for="en">Energy (1 to 5)</label><select id="en"></select></div>
+<div><label for="md">Mood (1 to 5)</label><select id="md"></select></div>
+</div>
+<label for="sens">One word for the sensation</label><input id="sens" type="text" placeholder="tight, warm, fluttery…">
+<label for="note">What happened today</label><textarea id="note" rows="3"></textarea>
+<button class="btn" id="save">Save entry</button>
+<p class="fine">Entries stay on this device. For self-reflection and general wellness only, not medical advice.</p>
+</div>
+<div class="card"><h2>Your diary</h2><p class="fine" id="insight"></p><div id="list"></div></div>
+</section>
+</div></div>
+<div class="cta-band">
+<h2>Want your full chart?</h2>
+<p>The Decan Wheel shows where the Sun stands today. For your personal chart &mdash; your Moon sign, daily forecast, and guided rituals &mdash; <a href="https://lunaaura.online">try your full chart in LunaAura</a>.</p>
+</div>
+<p class="fine">The Decan Wheel uses the later Hellenistic version of the decans &mdash; 36 equal parts of the Sun&rsquo;s yearly path &mdash; so the dates are approximate. Diary entries are stored only in your own browser and never leave your device.</p>
+
+</div>
+</main>
+<footer class="site-footer">
+<div class="wrap wide">
+<nav aria-label="Footer navigation"><ul><li><a href="../about/">About</a></li><li><a href="../contact/">Contact</a></li><li><a href="../privacy/">Privacy</a></li><li><a href="../affiliate-disclosure/">Affiliate Disclosure</a></li></ul></nav>
+<p>Sky Lineages is made by <a href="https://lunaaura.online">LunaAura</a>. Some links on this site may in future earn us a commission at no extra cost to you; there are currently no affiliate links on this site. Read our <a href="../affiliate-disclosure/">affiliate disclosure</a>.</p>
+<p>© 2026 Sky Lineages. Educational content only — not a substitute for professional advice.</p>
+</div>
+</footer>
+<script src="../assets/js/main.js"></script>
+<script>
+(function(){
+var SIGNS=["Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagittarius","Capricorn","Aquarius","Pisces"];
+var ORD=["1st","2nd","3rd"];
+var PH=[["New Moon","🌑","a quiet beginning: write down one thing you want to start."],["Waxing Crescent","🌒","small steps gather strength: do one small thing today."],["First Quarter","🌓","a choice is asking to be made: act on one thing."],["Waxing Gibbous","🌔","what you started needs adjusting: refine before the peak."],["Full Moon","🌕","what has been growing becomes visible: notice what feels complete."],["Waning Gibbous","🌖","what you learned can be shared: give something back."],["Last Quarter","🌗","something has grown heavy: release one thing."],["Waning Crescent","🌘","the cycle is closing: rest and let it end."]];
+var DAY=86400000, now=new Date();
+function mod(a,n){return ((a%n)+n)%n}
+function rad(d){return d*Math.PI/180}
+// Sun longitude (approx.)
+var d=now.getTime()/DAY-10957.5;
+var L=mod(280.460+0.9856474*d,360), g=mod(357.528+0.9856003*d,360);
+var lon=mod(L+1.915*Math.sin(rad(g))+0.020*Math.sin(rad(2*g)),360);
+var cur=Math.floor(lon/10);
+// Moon phase
+var age=mod((now.getTime()-Date.UTC(2000,0,6,18,14))/DAY,29.530588853);
+var pi=Math.floor(age/29.530588853*8+0.5)%8, ph=PH[pi];
+function fmt(t){return t.toLocaleDateString(undefined,{month:"short",day:"numeric"})}
+function range(i){var s=new Date(now.getTime()+((i*10-lon)/0.9856)*DAY);if(i*10-lon>180)s=new Date(s.getTime()-365.25*DAY);if(i*10-lon<-180)s=new Date(s.getTime()+365.25*DAY);return fmt(s)+" to "+fmt(new Date(s.getTime()+10*DAY))}
+function label(i){return "Decan "+(i+1)+": "+ORD[i%3]+" decan of "+SIGNS[Math.floor(i/3)]}
+// Wheel
+var svg=document.getElementById("wheel"),ns="http://www.w3.org/2000/svg",h="";
+function pt(r,a){return (180+r*Math.sin(rad(a))).toFixed(1)+" "+(180-r*Math.cos(rad(a))).toFixed(1)}
+for(var i=0;i<36;i++){var a0=i*10,a1=a0+10;
+h+='<path class="w'+(i===cur?" now":"")+'" tabindex="0" role="button" data-i="'+i+'" aria-label="'+label(i)+'" d="M'+pt(112,a0)+" L"+pt(168,a0)+" A168 168 0 0 1 "+pt(168,a1)+" L"+pt(112,a1)+" A112 112 0 0 0 "+pt(112,a0)+' Z"/>';
+var m=pt(140,a0+5).split(" ");h+='<text class="num" x="'+m[0]+'" y="'+(parseFloat(m[1])+3)+'">'+(i+1)+'</text>';}
+h+='<text x="180" y="170" text-anchor="middle" font-size="40">'+ph[1]+'</text><text x="180" y="200" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-size="17" fill="currentColor">'+ph[0]+'</text><text x="180" y="218" text-anchor="middle" font-size="9" fill="currentColor" opacity=".7">Sun in decan '+(cur+1)+'</text>';
+svg.innerHTML=h; svg.style.color="var(--ink)";
+var info=document.getElementById("info");
+function show(i){var els=svg.querySelectorAll(".w");for(var k=0;k<els.length;k++)els[k].classList.toggle("sel",k===i);
+info.innerHTML="<h2>"+label(i)+"</h2><p style=\"margin:0\">About "+range(i)+(i===cur?". <b>The Sun is here today.</b>":".")+"</p>"}
+svg.addEventListener("click",function(e){var t=e.target.closest(".w");if(t)show(+t.dataset.i)});
+svg.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){var t=e.target.closest(".w");if(t){e.preventDefault();show(+t.dataset.i)}}});
+show(cur);
+document.getElementById("omen").textContent="If the Moon is "+ph[0]+" and the Sun stands in decan "+(cur+1)+" ("+SIGNS[Math.floor(cur/3)]+"), then "+ph[2];
+var sir=new Date(now.getFullYear(),6,20);if(sir<now)sir=new Date(now.getFullYear()+1,6,20);
+document.getElementById("sirius").textContent="Egypt’s old new year began when Sirius first reappeared before dawn, around late July. That is about "+Math.round((sir-now)/DAY)+" days from now.";
+// Tabs
+var tabs=[["t1","p1"],["t2","p2"]];
+tabs.forEach(function(p){document.getElementById(p[0]).addEventListener("click",function(){tabs.forEach(function(q){var on=q[0]===p[0];document.getElementById(q[0]).setAttribute("aria-selected",on);document.getElementById(q[1]).hidden=!on})})});
+// Diary
+["en","md"].forEach(function(id){var s=document.getElementById(id);for(var n=1;n<=5;n++)s.add(new Option(n,n));s.value=3});
+var sky=document.getElementById("sky");sky.value=ph[0]+" ("+ph[1]+"), Sun in decan "+(cur+1);
+var KEY="lunaaura-sky-diary",mem=[];
+function load(){try{return JSON.parse(localStorage.getItem(KEY))||[]}catch(e){return mem}}
+function store(a){mem=a;try{localStorage.setItem(KEY,JSON.stringify(a))}catch(e){}}
+function esc(s){var x=document.createElement("div");x.textContent=s;return x.innerHTML}
+function render(){var a=load(),el=document.getElementById("list"),ins=document.getElementById("insight");
+if(!a.length){el.innerHTML="";ins.textContent="No entries yet. Save your first one above.";return}
+var c={};a.forEach(function(e){c[e.area]=(c[e.area]||0)+1});var top=Object.keys(c).sort(function(x,y){return c[y]-c[x]})[0];
+ins.textContent=a.length+(a.length===1?" entry":" entries")+". Most noted area: "+top+".";
+el.innerHTML=a.map(function(e,i){return '<div class="entry"><b>'+esc(e.date)+'</b> <span class="fine">'+esc(e.sky)+"; "+esc(e.wx)+"</span><br>"+esc(e.area)+(e.sens?" ("+esc(e.sens)+")":"")+", energy "+e.en+", mood "+e.md+(e.note?"<br>"+esc(e.note):"")+'<br><button class="del" data-i="'+i+'">Delete</button></div>'}).join("")}
+document.getElementById("save").addEventListener("click",function(){var a=load();var v=function(i){return document.getElementById(i).value};
+a.unshift({date:new Date().toLocaleDateString(undefined,{weekday:"short",month:"short",day:"numeric",year:"numeric"}),sky:v("sky"),wx:v("wx"),area:v("area"),sens:v("sens").trim(),en:v("en"),md:v("md"),note:v("note").trim()});
+store(a);document.getElementById("note").value="";document.getElementById("sens").value="";render()});
+document.getElementById("list").addEventListener("click",function(e){var b=e.target.closest(".del");if(b){var a=load();a.splice(+b.dataset.i,1);store(a);render()}});
+render();
+})();
+</script>
+</body>
+</html>

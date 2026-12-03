@@ -1,0 +1,5 @@
+# TODO: replace skylineages.example.com with the real domain.
+User-agent: *
+Allow: /
+
+Sitemap: https://madisonmcmillen94-sketch.github.io/sky-lineages/sitemap.xml
