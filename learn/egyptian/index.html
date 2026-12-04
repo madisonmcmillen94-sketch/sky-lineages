@@ -52,19 +52,19 @@
 <p>What the Egyptians left us is not just a calendar but a way of thinking about the night: as something ordered, watchable, and worth painting on the inside of a coffin so that no one &mdash; living or dead &mdash; would lose track of the hours.</p>
 
 
-<!-- TODO: connect your email tool: replace action="#" with your MailerLite or Buttondown
-     form endpoint, then remove data-mailer. The form currently shows a friendly
-     "not connected yet" message and stores nothing. -->
-<form class="signup" action="#" data-mailer="mailerlite-or-buttondown" method="post">
+<form class="signup" action="https://assets.mailerlite.com/jsonp/2845174/forms/205881799671285206/subscribe" method="post" target="ml-frame" data-ml-form>
 <h2>Get the free starter kit</h2>
 <p>Sign up for a free blank body chart page and the 7-day <strong>Sky Lineages 101</strong> email course &mdash; one short lesson a day about how ancient sky-watchers read the heavens.</p>
 <label for="egyptian-email">Email address</label>
-<input id="egyptian-email" name="email" type="email" required autocomplete="email" placeholder="you@example.com">
+<input id="egyptian-email" name="fields[email]" type="email" required autocomplete="email" placeholder="you@example.com">
 <label for="egyptian-name">First name (optional)</label>
-<input id="egyptian-name" name="first_name" type="text" autocomplete="given-name">
+<input id="egyptian-name" name="fields[name]" type="text" autocomplete="given-name">
+<input type="hidden" name="ml-submit" value="1">
+<input type="hidden" name="anticsrf" value="true">
 <button class="btn" type="submit">Send me the starter kit</button>
 <p class="form-note" aria-live="polite"></p>
 </form>
+<iframe name="ml-frame" class="ml-frame" title="" aria-hidden="true" tabindex="-1"></iframe>
 
 
 </div>

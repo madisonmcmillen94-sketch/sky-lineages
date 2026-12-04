@@ -105,6 +105,7 @@ a:hover{color:var(--gold)}
   border:1px solid var(--line); border-radius:8px; padding:10px 12px}
 .form-note{color:var(--muted); font-size:.92rem; margin:10px 0 0}
 .form-note.ok{color:var(--ink)}
+.ml-frame{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); border:0; padding:0}
 .contact-form label{display:block; font-weight:600; font-size:.95rem; margin:12px 0 4px}
 .contact-form textarea{resize:vertical}
 

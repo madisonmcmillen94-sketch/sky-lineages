@@ -14,15 +14,12 @@
   choose the branch/folder. A custom domain is set in the same screen.
 - GitHub Pages serves the pretty URLs (`/learn/babylonian/`) as-is.
 
-## 2. Email list (signup forms)
+## 2. Email list (signup forms) — DONE Dec 3, 2026
 
-- The Home page and the bottom of each Learn page have a signup form for the
-  free blank body chart page + the 7-day "Sky Lineages 101" email course.
-- The form action is currently a placeholder (`action="#"`). Replace it with
-  your MailerLite or Buttondown form endpoint (each gives you a form action
-  URL when you create a form), and remove the `data-mailer` attribute so the
-  "not connected yet" message stops showing.
-- Then create the welcome email + the 7-day course in that tool.
+- **MailerLite chosen** (free plan: 250 subscribers, 2,500 emails/month, 3 automations — the 7-day course runs free). Account: **Sky Lineages**, madisonmcmillen94@gmail.com. Industry: Health & Wellness.
+- Form **"Sky Lineages Starter Kit"** (embedded, ID 205881799671285206), subscriber group of the same name, 0 subscribers at creation. Fields: Email (required), First name (optional). Double opt-in is ON — new signups must click the confirmation email before they receive anything.
+- All 4 site signup forms (Home + 3 Learn pages) now post to the MailerLite endpoint `https://assets.mailerlite.com/jsonp/2845174/forms/205881799671285206/subscribe` (fields `fields[email]` / `fields[name]`, hidden `ml-submit=1` + `anticsrf=true`) via a hidden iframe, so visitors stay on the page and see a "check your inbox to confirm" note. `data-mailer` removed; the "not connected yet" message is gone.
+- Still to do in MailerLite: create the welcome email + the 7-day "Sky Lineages 101" course as ONE automation triggered when a subscriber joins the "Sky Lineages Starter Kit" group. Full draft ready at `~/workspace/sky-lineages-101-course-draft.md` (welcome + Days 1–7, each ~150 words + a 2-minute nightly practice, links to the live site). Freebie for the welcome email: a single body-outline page from the Body Chart printable pack — not the whole 10-page pack, so the $5 Printable Pack keeps its value.
 
 ## 3. Store checkout (Buy buttons)
 

@@ -28,15 +28,21 @@
       navBtn.setAttribute("aria-expanded", open ? "true" : "false");
     });
   }
-  // Signup forms: not connected to a mailer yet — say so honestly, store nothing.
-  document.querySelectorAll("form[data-mailer]").forEach(function(form){
-    form.addEventListener("submit", function(e){
-      e.preventDefault();
+  // Signup forms: post to MailerLite in a hidden iframe so the visitor stays
+  // on the page. MailerLite has double opt-in on, so the note asks them to
+  // confirm through the email it sends.
+  document.querySelectorAll("form[data-ml-form]").forEach(function(form){
+    form.addEventListener("submit", function(){
+      var frame = form.parentElement.querySelector("iframe.ml-frame");
       var note = form.querySelector(".form-note");
-      if (note) {
-        note.textContent = "Thanks \u2014 the email list isn\u2019t connected yet, so this signup wasn\u2019t sent. Check back soon.";
-        note.classList.add("ok");
-      }
+      if (!frame) return;
+      frame.addEventListener("load", function onLoad(){
+        frame.removeEventListener("load", onLoad);
+        if (note) {
+          note.textContent = "You\u2019re almost in \u2014 check your inbox and click the confirmation link to get your free body chart and start the course.";
+          note.classList.add("ok");
+        }
+      });
     });
   });
   // Contact form: not connected yet.
