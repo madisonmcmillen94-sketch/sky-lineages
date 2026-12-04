@@ -56,11 +56,5 @@
       }
     });
   });
-  // Buy buttons: checkout not connected yet.
-  document.querySelectorAll("[data-buy]").forEach(function(btn){
-    btn.addEventListener("click", function(){
-      var note = btn.parentElement.querySelector(".buy-note");
-      if (note) note.textContent = "Checkout isn\u2019t connected yet \u2014 check back soon.";
-    });
-  });
+  // Buy buttons are plain Gumroad checkout links (?wanted=true) — no JS needed.
 })();

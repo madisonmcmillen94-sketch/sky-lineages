@@ -21,13 +21,12 @@
 - All 4 site signup forms (Home + 3 Learn pages) now post to the MailerLite endpoint `https://assets.mailerlite.com/jsonp/2845174/forms/205881799671285206/subscribe` (fields `fields[email]` / `fields[name]`, hidden `ml-submit=1` + `anticsrf=true`) via a hidden iframe, so visitors stay on the page and see a "check your inbox to confirm" note. `data-mailer` removed; the "not connected yet" message is gone.
 - Still to do in MailerLite: create the welcome email + the 7-day "Sky Lineages 101" course as ONE automation triggered when a subscriber joins the "Sky Lineages Starter Kit" group. Full draft ready at `~/workspace/sky-lineages-101-course-draft.md` (welcome + Days 1–7, each ~150 words + a 2-minute nightly practice, links to the live site). Freebie for the welcome email: a single body-outline page from the Body Chart printable pack — not the whole 10-page pack, so the $5 Printable Pack keeps its value.
 
-## 3. Store checkout (Buy buttons)
+## 3. Store checkout (Buy buttons) — DONE Dec 4, 2026
 
 - Printables & Store has three products: The Body Chart Guide ($9), the
   Body Chart Printable Pack ($5), and the Complete Bundle ($12, best value).
-- Each Buy button is a placeholder that shows "Checkout isn't connected yet".
-  Replace each button with your Stripe payment link, Gumroad product link,
-  or Muse store link (marked with `TODO: connect checkout` in the HTML).
+- Each Buy button is now a plain Gumroad checkout link (`?wanted=true`, straight to the payment form):
+  Guide https://9039124990590.gumroad.com/l/body-chart-guide, Pack https://9039124990590.gumroad.com/l/body-chart-guide-printable-pack, Bundle https://9039124990590.gumroad.com/l/body-chart-guide-complete-bundle. All three Gumroad products created Dec 4, 2026, published and verified live with their PDFs attached.
 - The product files themselves (the Guide PDF/EPUB and the Printable Pack)
   live in the LunaAura app repo under `public/shop/`.
 
